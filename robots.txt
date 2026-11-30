@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freioh5-cmyk.github.io/gaon-nusu/sitemap.xml
