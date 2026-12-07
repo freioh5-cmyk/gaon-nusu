@@ -65,10 +65,19 @@ footer { background: #102d4d; color: #dce8f2; text-align: center; padding: 30px 
   .photo-card img { height: 200px; }
 footer { padding-bottom: 130px; font-size: 22px; line-height: 1.8; }
 footer strong { font-size: 26px; }
+
 .cards {
-  grid-template-columns: 1fr;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
 }
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
 .card {
   padding: 20px;
 }
